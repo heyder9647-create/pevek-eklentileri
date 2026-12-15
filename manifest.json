@@ -25,6 +25,28 @@
         "mp4"
       ],
       "supportsExternalPlayer": true
+    },
+    {
+      "id": "filmci",
+      "name": "Filmci",
+      "description": "infilmizle.com — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "heyder9647-create",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/filmci.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=infilmizle.com&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
     }
   ]
 }

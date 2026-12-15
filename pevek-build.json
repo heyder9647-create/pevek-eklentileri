@@ -1,11 +1,12 @@
 {
-  "builtAt": "2026-12-15T23:16:30.074Z",
+  "builtAt": "2026-12-15T23:29:49.500Z",
   "repo": "heyder9647-create/pevek-eklentileri",
-  "sites": 1,
+  "sites": 2,
   "bundles": 0,
   "cloudstreamModules": [
-    "ATV"
+    "ATV",
+    "Filmci"
   ],
-  "nuvioProviders": 1,
+  "nuvioProviders": 2,
   "errors": []
 }
