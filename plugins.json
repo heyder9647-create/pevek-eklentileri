@@ -19,5 +19,26 @@
         "description": "ATV (atv.com.tr) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/heyder9647-create/pevek-eklentileri/builds/ATV.cs3",
         "name": "ATV"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=infilmizle.com&sz=128",
+        "fileHash": "sha256-6cc805250f2721f125a59ec244b82ce882595efb8d033fdfb434176ac66f8fd5",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/heyder9647-create/pevek-eklentileri",
+        "fileSize": 132312,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "heyder9647-create"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "Filmci",
+        "description": "Filmci (infilmizle.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/heyder9647-create/pevek-eklentileri/builds/Filmci.cs3",
+        "name": "Filmci"
     }
 ]
