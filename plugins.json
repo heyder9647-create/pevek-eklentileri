@@ -40,5 +40,26 @@
         "description": "Filmci (infilmizle.com) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/heyder9647-create/pevek-eklentileri/builds/Filmci.cs3",
         "name": "Filmci"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=yesilcamtv.com.tr&sz=128",
+        "fileHash": "sha256-2e68f6dbfebee9b8af8c3b0f2757324b4f54cbd451a65c53c42bfc7c7ad92c2a",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/heyder9647-create/pevek-eklentileri",
+        "fileSize": 132312,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "heyder9647-create"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "Yesilcamtv",
+        "description": "Yesilcamtv (yesilcamtv.com.tr) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/heyder9647-create/pevek-eklentileri/builds/Yesilcamtv.cs3",
+        "name": "Yesilcamtv"
     }
 ]
