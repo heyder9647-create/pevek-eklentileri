@@ -9,6 +9,7 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/heyder9647-create/pevek-eklentileri/builds/manifest.json`
 
-## Siteler (2)
+## Siteler (3)
 - ATV — https://www.atv.com.tr
 - Filmci — https://infilmizle.com
+- Yesilcamtv — https://yesilcamtv.com.tr
