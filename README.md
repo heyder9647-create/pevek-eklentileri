@@ -12,5 +12,6 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/heyder9647
 ## Siteler
 - **ATV** — https://www.atv.com.tr
 - **Filmci** — https://infilmizle.com
+- **Kanal D** — https://www.kanald.com.tr
 - **Yesilcamtv** — https://yesilcamtv.com.tr
 

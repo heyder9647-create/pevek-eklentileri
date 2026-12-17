@@ -1,6 +1,6 @@
 {
   "name": "Pêvek Eklentilerim",
-  "version": "2026.12.16",
+  "version": "2026.12.17",
   "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
   "author": "heyder9647-create",
   "scrapers": [
@@ -39,6 +39,28 @@
       "filename": "providers/filmci.js",
       "enabled": true,
       "logo": "https://www.google.com/s2/favicons?domain=infilmizle.com&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "kanald",
+      "name": "Kanal D",
+      "description": "kanald.com.tr — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "heyder9647-create",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/kanald.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=kanald.com.tr&sz=128",
       "contentLanguage": [
         "tr"
       ],

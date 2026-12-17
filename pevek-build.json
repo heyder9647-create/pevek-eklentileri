@@ -1,13 +1,14 @@
 {
-  "builtAt": "2026-12-16T07:56:18.180Z",
+  "builtAt": "2026-12-17T07:38:37.855Z",
   "repo": "heyder9647-create/pevek-eklentileri",
-  "sites": 3,
+  "sites": 4,
   "bundles": 0,
   "cloudstreamModules": [
     "ATV",
     "Filmci",
+    "KanalD",
     "Yesilcamtv"
   ],
-  "nuvioProviders": 3,
+  "nuvioProviders": 4,
   "errors": []
 }
